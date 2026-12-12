@@ -1,5 +1,7 @@
 # ReviewRadar AI – Yelp Dataset
 
+**Related portfolio:** [ReviewRadar AI case study by Thanuka Ellepola](https://thanukaellepola.com/en/projects/reviewradar-ai) · [Data science portfolio](https://thanukaellepola.com/en/data-scientist) · [Technical article on sentiment ensemble metrics](https://thanukaellepola.com/en/blog/reviewradar-sentiment-ensemble-metrics).
+
 ReviewRadar AI is an end-to-end review intelligence platform. This repo contains the full pipeline to process the Yelp Open Dataset: load → clean → store → analyze → extract features → generate insights.
 
 ## 📊 Modules Covered
